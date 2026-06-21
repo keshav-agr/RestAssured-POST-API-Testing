@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-22T01:36:53 IST" name="API Suite" finished-at="2026-06-22T01:37:00 IST" duration-ms="6612">
+    <groups>
+    </groups>
+    <test started-at="2026-06-22T01:36:53 IST" name="POST API Test" finished-at="2026-06-22T01:37:00 IST" duration-ms="6612">
+      <class name="com.apiTesting.PostAPIBDD">
+        <test-method signature="postRequestBDD()[pri:0, instance:com.apiTesting.PostAPIBDD@5e0e82ae]" started-at="2026-06-22T01:36:53 IST" name="postRequestBDD" finished-at="2026-06-22T01:36:59 IST" duration-ms="6158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postRequestBDD -->
+      </class> <!-- com.apiTesting.PostAPIBDD -->
+      <class name="com.apiTesting.PostAPITest">
+        <test-method signature="postRequestTest()[pri:0, instance:com.apiTesting.PostAPITest@13c9d689]" started-at="2026-06-22T01:36:59 IST" name="postRequestTest" finished-at="2026-06-22T01:37:00 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postRequestTest -->
+      </class> <!-- com.apiTesting.PostAPITest -->
+    </test> <!-- POST API Test -->
+  </suite> <!-- API Suite -->
+</testng-results>
